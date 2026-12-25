@@ -1,4 +1,4 @@
-📺 IP-TV
+### 📺 IP-TV
 
 A curated collection of IPTV streaming channels in M3U playlist format.
 
@@ -18,9 +18,9 @@ Replace "v1" with the desired playlist version.
 
 ---
 
-📦 Versions
+📲 Versions
 
-🔹 V1 — Initial Release
+• V1 — Initial Release
 
 The first release of IP-TV.
 
@@ -28,7 +28,7 @@ The first release of IP-TV.
 - Basic international channel collection.
 - M3U playlist support.
 
-🔹 V2 — Expanded Collection
+• V2 — Expanded Collection
 
 An expanded version of the original playlist.
 
@@ -38,11 +38,15 @@ An expanded version of the original playlist.
 - More channel variety than V1.
 - Improved channel collection.
 
+• V3 ─ only a local channels
+
+- "coming soon"
 ---
 
-📡 Compatibility
-
-The playlists use the ".m3u" format and can be opened with compatible IPTV players, such as:
+Note :
+this a use .m3u8 and .m3u
+not working his a YouTube links (live)
+and support his a platform 
 
 - VLC Media Player
 - Kodi
@@ -69,15 +73,6 @@ The playlists use the ".m3u" format and can be opened with compatible IPTV playe
 
 ---
 
-📌 Project Information
-
-Information| Details
-Project| IP-TV
-Format| M3U
-Repository| "finndevlp/ip-tv"
-Latest documented version| V2
-Channel coverage| International
-
----
-
-Made for IPTV enthusiasts. 📺
+Information repository 
+dev : finndev 
+version : v2<br>type repo : communication and networking 
