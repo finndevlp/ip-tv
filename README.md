@@ -40,7 +40,8 @@ An expanded version of the original playlist.
 
 • V3 ─ only a local channels
 
-- "coming soon"
+- remove foreign channels
+- check a link channels
 ---
 
 Note :
